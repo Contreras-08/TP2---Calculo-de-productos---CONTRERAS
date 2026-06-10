@@ -1,16 +1,25 @@
-class Product {
-  // Atributos
-  String name;
-  String email; 
+class User {
+  String usuario;
   String pass;
 
-  // Constructor
-  Product({required this.name, required this.email, required this.pass});
+  User({required this.usuario, required this.pass});
 }
 
-
-Product miProducto = Product(
-  name: 'Tomas Contreras', 
-  email: 'tomicontreras2008@gmail.com', 
+User usuarioCorrecto = User(
+  usuario: 'tomas',
   pass: 'ORT1234',
 );
+
+class Product {
+  String nombre;
+  String descripcion;
+  double precio;
+  int cantidad;
+
+  Product({
+    required this.nombre,
+    required this.descripcion,
+    required this.precio,
+    required this.cantidad,
+  });
+}
